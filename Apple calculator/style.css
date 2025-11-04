@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  background: #191919;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+.calculator {
+  background: #222;
+  border-radius: 40px;
+  box-shadow: 0 4px 40px rgba(0,0,0,0.5);
+  width: 340px;
+  padding: 30px 20px 24px 20px;
+}
+
+.display {
+  background: black;
+  color: white;
+  font-size: 2.6em;
+  border-radius: 18px;
+  min-height: 68px;
+  text-align: right;
+  padding: 24px 20px 12px 10px;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  grid-template-rows: repeat(5, 64px);
+  gap: 12px;
+}
+
+.btn {
+  font-size: 1.5em;
+  border: none;
+  border-radius: 50%;
+  background: #333;
+  color: white;
+  transition: filter 0.2s;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+.btn:active {
+  filter: brightness(1.3);
+}
+
+.light-gray {
+  background: #a5a5a5;
+  color: #111;
+}
+
+.orange {
+  background: #f69906;
+  color: white;
+}
+
+.dark {
+  background: #353535;
+  color: white;
+}
+
+.zero {
+  grid-column: span 2;
+  border-radius: 36px;
+  text-align: left;
+  padding-left: 32px !important;
+  justify-self: left;
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    width: 100vw;
+    padding: 10px;
+    border-radius: 0;
+  }
+  .buttons, .btn {
+    font-size: 1.1em;
+  }
+}
